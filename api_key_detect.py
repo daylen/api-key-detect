@@ -1,6 +1,6 @@
 import sys, os, re, itertools
 
-ignored = ['.git', 'node_modules', 'bower_components', '.sass-cache', '.png', '.ico', '.mov']
+ignored = ['.git', 'node_modules', 'bower_components', '.sass-cache', '.png', '.ico', '.mov', '.ai','package-lock.json', '.idea']
 api_key_min_entropy_ratio = 0.5
 api_key_min_length = 7
 
